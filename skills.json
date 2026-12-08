@@ -1,0 +1,42 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "repository": "https://github.com/amanawsm/agent-skills",
+  "skills": [
+    {
+      "name": "knowledge-graph",
+      "path": "skills/knowledge-graph/SKILL.md",
+      "tags": ["navigation", "ast", "code-index", "dependencies"]
+    },
+    {
+      "name": "self-improve",
+      "path": "skills/self-improve/SKILL.md",
+      "tags": ["memory", "lessons", "continuous-learning"]
+    },
+    {
+      "name": "code-reviewer",
+      "path": "skills/code-reviewer/SKILL.md",
+      "tags": ["review", "diff", "verification", "subagent"]
+    },
+    {
+      "name": "plan-council",
+      "path": "skills/plan-council/SKILL.md",
+      "tags": ["planning", "architecture", "security", "trade-offs"]
+    },
+    {
+      "name": "quota-saver",
+      "path": "skills/quota-saver/SKILL.md",
+      "tags": ["tokens", "flash", "compact", "optimization"]
+    },
+    {
+      "name": "animated-web",
+      "path": "skills/animated-web/SKILL.md",
+      "tags": ["web", "animation", "css", "seo", "promo"]
+    },
+    {
+      "name": "github-security",
+      "path": "skills/github-security/SKILL.md",
+      "tags": ["security", "secrets", "gitignore", "releases"]
+    }
+  ]
+}
