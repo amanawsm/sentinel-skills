@@ -36,6 +36,9 @@ chmod +x install.sh
 
 # Install globally across Antigravity, Claude Code, Codex, and OpenCode:
 ./install.sh all
+
+# Connect any new or existing project to the centralized Knowledge Graph, Lessons & Security Gate:
+python3 scripts/init_project.py /path/to/your/project
 ```
 
 Or target a single environment:
