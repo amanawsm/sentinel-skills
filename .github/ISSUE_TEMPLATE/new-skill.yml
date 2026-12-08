@@ -1,0 +1,23 @@
+name: Propose a New Skill or Rule
+description: Suggest a new AI agent skill, language parser, or security scan rule.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: skill_name
+    attributes:
+      label: Skill / Rule Name
+      placeholder: e.g., rust-security or db-migration-guard
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      placeholder: Describe what mistake or workflow gap this prevents.
+    validations:
+      required: true
+  - type: textarea
+    id: targets
+    attributes:
+      label: Supported Agents / Languages
+      placeholder: e.g., Antigravity, Claude Code, Codex, Python, Rust
